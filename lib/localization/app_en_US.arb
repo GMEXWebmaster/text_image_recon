@@ -1,0 +1,39 @@
+{
+  "@@locale": "en_US",
+  "appTitle": "Text Recognition",
+  "takePhoto": "Take Photo",
+  "selectFromGallery": "Select from Gallery",
+  "analyzing": "Analyzing image...",
+  "textRecognized": "Recognized Text",
+  "noTextFound": "No text found in the image",
+  "error": "Error",
+  "errorAnalyzing": "Error analyzing image",
+  "history": "History",
+  "noHistory": "No history available",
+  "delete": "Delete",
+  "save": "Save",
+  "cancel": "Cancel",
+  "date": "Date",
+  "deleteConfirmation": "Are you sure you want to delete this result?",
+  "select": "Select",
+  "deleteSelected": "Delete selected",
+  "deleteSelectedConfirmation": "Delete {count} selected item(s)?",
+  "@deleteSelectedConfirmation": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectAll": "Select all",
+  "deselectAll": "Deselect all",
+  "selected": "{count} selected",
+  "@selected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
+

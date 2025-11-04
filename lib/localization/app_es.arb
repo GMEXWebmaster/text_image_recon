@@ -1,0 +1,64 @@
+{
+  "@@locale": "es",
+  "appTitle": "Reconocimiento de Texto",
+  "@appTitle": {
+    "description": "Título de la aplicación"
+  },
+  "takePhoto": "Tomar Foto",
+  "@takePhoto": {
+    "description": "Botón para tomar foto"
+  },
+  "selectFromGallery": "Seleccionar de Galería",
+  "@selectFromGallery": {
+    "description": "Botón para seleccionar imagen de galería"
+  },
+  "analyzing": "Analizando imagen...",
+  "@analyzing": {
+    "description": "Mensaje mientras se analiza la imagen"
+  },
+  "textRecognized": "Texto Reconocido",
+  "@textRecognized": {
+    "description": "Título de la sección de texto reconocido"
+  },
+  "noTextFound": "No se encontró texto en la imagen",
+  "@noTextFound": {
+    "description": "Mensaje cuando no se encuentra texto"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Título de error"
+  },
+  "errorAnalyzing": "Error al analizar la imagen",
+  "@errorAnalyzing": {
+    "description": "Mensaje de error al analizar"
+  },
+  "history": "Historial",
+  "@history": {
+    "description": "Título de historial"
+  },
+  "noHistory": "No hay historial disponible",
+  "@noHistory": {
+    "description": "Mensaje cuando no hay historial"
+  },
+  "delete": "Eliminar",
+  "@delete": {
+    "description": "Botón eliminar"
+  },
+  "save": "Guardar",
+  "@save": {
+    "description": "Botón guardar"
+  },
+  "cancel": "Cancelar",
+  "@cancel": {
+    "description": "Botón cancelar"
+  },
+  "date": "Fecha",
+  "@date": {
+    "description": "Etiqueta de fecha"
+  },
+  "deleteConfirmation": "¿Estás seguro de que deseas eliminar este resultado?",
+  "@deleteConfirmation": {
+    "description": "Mensaje de confirmación para eliminar"
+  }
+}
+

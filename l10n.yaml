@@ -1,0 +1,4 @@
+arb-dir: lib/localization
+template-arb-file: app_es_MX.arb
+output-localization-file: app_localizations.dart
+
